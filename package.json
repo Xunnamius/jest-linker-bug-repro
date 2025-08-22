@@ -1,7 +1,13 @@
 {
+  "scripts": {
+    "test": "npm run test-24",
+    "test-22": "node_modules/node~22/bin/node --experimental-vm-modules node_modules/.bin/jest",
+    "test-24": "node_modules/node~24/bin/node --experimental-vm-modules node_modules/.bin/jest"
+  },
   "dependencies": {
     "execa": "^9.6.0",
     "jest": "^30.0.5",
-    "node": "^24.6.0"
+    "node~22": "npm:node@^22.18.0",
+    "node~24": "npm:node@^24.6.0"
   }
 }
